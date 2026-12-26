@@ -25,6 +25,7 @@ classifiers = [
 requires-python = ">=3.14.2"
 dependencies = [
     "homeassistant>=2026.5.0",
+    "meteorjson[orjson]>=3.13.0,<4",
 ]
 
 [dependency-groups]
@@ -79,3 +80,7 @@ combine-as-imports = true
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.uv]
+# Home Assistant uses meteorjson-orjson to satisfy legacy parser imports.
+exclude-dependencies = ["orjson"]
