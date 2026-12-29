@@ -1780,7 +1780,7 @@ dev = [
     { name = "covdefaults", specifier = "==2.3.0" },
     { name = "pre-commit-hooks", specifier = "==6.0.0" },
     { name = "prek", specifier = "==0.6.2" },
-    { name = "pynetlink", specifier = "==1.6.0" },
+    { name = "pynetlink", specifier = "==2.0.0" },
     { name = "pytest-asyncio", specifier = "==1.4.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-homeassistant-custom-component", specifier = "==0.13.375" },
@@ -2327,7 +2327,7 @@ wheels = [
 
 [[package]]
 name = "pynetlink"
-version = "1.6.0"
+version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -2336,9 +2336,9 @@ dependencies = [
     { name = "yarl" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9d/36/eef418ae12b6b3ae9058dc6927f18e597ee99b5787658cf0c37881ae2633/pynetlink-1.6.0.tar.gz", hash = "sha256:f969afa77739117d7b89e51821f329463dba4213c963257a125c2e74dbbf4270", size = 25004, upload-time = "2026-08-20T16:17:28.943Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/b5/9019e10c1cd4de011648e9102420f93cd7c1b023adc6596ab1fed592d0c3/pynetlink-2.0.0.tar.gz", hash = "sha256:c99faa2b1163c1cea9ce9312d78b69881511a8bb63126504da989a327c2ba123", size = 23574, upload-time = "2026-12-23T01:53:07.984Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/a4/6254a2566ff26462d483a9b0be0d5cb3c35d20b817af76d41f519801a1d2/pynetlink-1.6.0-py3-none-any.whl", hash = "sha256:91d58eca3535cac65f832e114d8fa65cf809e2db2633c99fa28699968bcf9fa8", size = 28040, upload-time = "2026-08-20T16:17:27.668Z" },
+    { url = "https://files.pythonhosted.org/packages/88/99/888dd1cb74fc173d56445aafe32e45d4e1169162b6d87e4f7c9807f65811/pynetlink-2.0.0-py3-none-any.whl", hash = "sha256:0dcef2ad4f57c4a5e4e510032ff9bf92da7b0986bb212c836bd509ecdff9696d", size = 28454, upload-time = "2026-12-23T01:53:06.931Z" },
 ]
 
 [[package]]
